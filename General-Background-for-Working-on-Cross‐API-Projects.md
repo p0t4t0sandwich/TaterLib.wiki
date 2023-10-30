@@ -16,9 +16,7 @@ You also might be thinking to yourself "isn't this just what [Architectury](http
 
 ## The Best Part
 
-The cross-API event API. Yes you heard that right, this is my pride and joy with this project and allows me to do most of what I do. Before I had this implemented I'd have to write event listeners for every API and send all the objects down to the common logic. Now I just have event listeners defined in common Java that just get the abstracted objects delivered right to them.
-
-I must admit, the current implementation needs some work, which is what I'm doing over on [this branch](https://github.com/p0t4t0sandwich/TaterLib/tree/event-rewrite) where I'm abstracting the events themselves down to common Java. I do think however, that I'll drop the `Abstract` prefix when I inevitably rewrite the project ~~again~~.
+The cross-API event API. Yes you heard that right, this is my pride and joy with this project and allows me to do most of what I do. Before I had this implemented I'd have to write event listeners for every API and send all the objects down to the common logic. Now I just have event listeners defined in common Java that just get the abstracted event classes delivered right to them.
 
 ## The End Goal
 
