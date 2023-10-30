@@ -12,6 +12,8 @@ In `...common.abstractions.item` there lives the interface `AbstractItemStack` t
 
 I hope that makes sense, then again I find myself scratching my head looking sideways at my code. By now you must be asking "why didn't you just make some weird remapper that implements X API for B platform??", and to that I say: I honestly don't know how. In the end I thought it would offer a lot more compatibility just to create a library that abstracts everything down to a common codespace.
 
+You also might be thinking to yourself "isn't this just what [Architectury](https://github.com/architectury) does?", and you'd be mostly correct, the differences being that TaterLib supports plugin APIs, only has one maintainer, and none of the pretty buildtools ~~yet~~.
+
 ## The Best Part
 
 The cross-API event API. Yes you heard that right, this is my pride and joy with this project and allows me to do most of what I do. Before I had this implemented I'd have to write event listeners for every API and send all the objects down to the common logic. Now I just have event listeners defined in common Java that just get the abstracted objects delivered right to them.
