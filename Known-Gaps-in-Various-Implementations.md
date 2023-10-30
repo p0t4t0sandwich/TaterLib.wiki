@@ -2,13 +2,14 @@ Here's a list of missing implementations that I've been trying to keep track of.
 
 Note: Features are backported, so it is safe to assume that all features missing in a version are also missing in older versions, unless specified otherwise. If you find an inconsistency here, feel free to raise an issue.
 
+## Events
+
 ### Bukkit latest
 
 - `AbstractAdvancementProgress` requires Paper's `PlayerAdvancementCriterionGrantEvent` to fire
 
 ### Bukkit 1.7.10
 
-- Doesn't seem to be an `EntitySpawnEvent`
 - `BukkitPlayerDeathEvent`'s `hasKeepInventory` and `setKeepInventory` are not implemented
 - `PlayerAdvancementProgressEvent` can not be implemented
 
