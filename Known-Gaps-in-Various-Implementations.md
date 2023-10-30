@@ -19,7 +19,7 @@ Note: Features are backported, so it is safe to assume that all features missing
 
 ### Bukkit beta 1.7.3
 
-- `PlayerDeathEvent` can not be implemented
+- `PlayerDeathEvent` needs an improved `getDeathMessage`
 - `onEntityDamageByEntity` and `onEntityDamageByBlock` need a proper listener
 - Doesn't support messaging channels
 
