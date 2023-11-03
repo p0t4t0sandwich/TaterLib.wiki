@@ -2,6 +2,12 @@ Here's a list of missing implementations that I've been trying to keep track of.
 
 Note: Features are backported, so it is safe to assume that all features missing in a version are also missing in older versions, unless specified otherwise. If you find an inconsistency here, feel free to raise an issue.
 
+## Commands
+
+### Sponge 8+
+
+- `BrigadierCommandRegisterEvent.getDispatcher()` does not return a usable dispatcher, as Sponge does not expose on as far as I'm aware.
+
 ## Events
 
 ### Bukkit latest
