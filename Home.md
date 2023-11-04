@@ -21,6 +21,6 @@ dependencies {
 }
 ```
 
-## Template
+## Getting Started
 
-Here's a [repo](https://github.com/p0t4t0sandwich/ExampleTaterLibPlugin) that contains a basic plugin that utilizes TaterLib, it has all the entry points laud out and needs minimal refactoring to start a project (check the readme for instructions).
+Follow this [guide](https://github.com/p0t4t0sandwich/TaterLib/wiki/Getting-Started) to get started working with cross-API and cross-version plugin/mods!
