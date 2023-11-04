@@ -21,6 +21,6 @@ dependencies {
 }
 ```
 
-## Template?
+## Template
 
-Currently I don't have a suitable template built yet for new projects, you can find some example project structures/implementations in [TaterComms](https://github.com/p0t4t0sandwich/TaterComms) and [BeeNameGenerator](https://github.com/p0t4t0sandwich/BeeNameGeneratorPlugin/).
+Here's a [repo](https://github.com/p0t4t0sandwich/ExampleTaterLibPlugin) that contains a basic plugin that utilizes TaterLib, it has all the entry points laud out and needs minimal refactoring to start a project (check the readme for instructions).
