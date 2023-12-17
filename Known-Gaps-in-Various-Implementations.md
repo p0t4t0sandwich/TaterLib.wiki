@@ -75,3 +75,17 @@ Note: Features are backported, so it is safe to assume that all features missing
 ### Velocity
 
 - `PlayerMessageEvent` needs `recipients` and `setRecipients`
+
+## Player
+
+## Bukkit b1.7.3
+
+- Missing `Player.getPing`
+
+## Sponge 4
+
+- Missing `PlayerInventory` implementation
+
+## Sponge All|
+
+- Missing `Player#setSpawn`
