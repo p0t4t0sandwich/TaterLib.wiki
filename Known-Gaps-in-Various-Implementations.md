@@ -86,6 +86,10 @@ Note: Features are backported, so it is safe to assume that all features missing
 
 - Set up NMS and use that for `Player.getPing` instead of reflection
 
+## Fabric 1.14
+
+- Missing `Player.getPing`
+
 ## Sponge 4
 
 - Missing `PlayerInventory` implementation
