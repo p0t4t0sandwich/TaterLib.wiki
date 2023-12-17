@@ -82,7 +82,7 @@ Note: Features are backported, so it is safe to assume that all features missing
 
 - Missing `Player.getPing`
 
-## Bukkit 1.8-1.20
+## Bukkit 1.8-1.17
 
 - Set up NMS and use that for `Player.getPing` instead of reflection
 
