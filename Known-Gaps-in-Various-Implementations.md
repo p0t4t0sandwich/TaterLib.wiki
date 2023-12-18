@@ -76,6 +76,11 @@ Note: Features are backported, so it is safe to assume that all features missing
 
 - `PlayerMessageEvent` needs `recipients` and `setRecipients`
 
+## Gamemodes
+
+- No Adventure mode below 1.3.1
+- No Spectator mode below 1.8
+
 ## Player
 
 ## Bukkit b1.7.3
