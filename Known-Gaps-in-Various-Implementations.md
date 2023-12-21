@@ -81,20 +81,27 @@ Note: Features are backported, so it is safe to assume that all features missing
 - No Adventure mode below 1.3.1
 - No Spectator mode below 1.8
 
+## Plugin Messages
+
+- Fabric All lacking an event listener server-side
+- Forge All lacking an event listener server-side
+- Forge 1.12.2 lacking a method to send
+- Sponge All lacking an event listener server-side
+
 ## Player
 
-## Bukkit b1.7.3
+### Bukkit b1.7.3
 
 - Missing `Player.getPing`
 
-## Bukkit 1.8-1.17
+### Bukkit 1.8-1.17
 
 - Set up NMS and use that for `Player.getPing` instead of reflection
 
-## Sponge 4
+### Sponge 4
 
 - Missing `PlayerInventory` implementation
 
-## Sponge All|
+### Sponge All
 
 - Missing `Player#setSpawn`
