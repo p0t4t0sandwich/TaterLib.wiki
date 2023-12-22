@@ -81,6 +81,10 @@ Note: Features are backported, so it is safe to assume that all features missing
 - No Adventure mode below 1.3.1
 - No Spectator mode below 1.8
 
+## Items
+
+- Forge 1.12 and below needs player inv handling
+
 ## Plugin Messages
 
 - Fabric All lacking an event listener server-side
