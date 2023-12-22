@@ -85,6 +85,10 @@ Note: Features are backported, so it is safe to assume that all features missing
 
 - Forge 1.12 and below needs player inv handling
 
+## Permissions
+
+- Forge 1.9.4 and below do not have a string-based permissions API
+
 ## Plugin Messages
 
 - Fabric All lacking an event listener server-side
