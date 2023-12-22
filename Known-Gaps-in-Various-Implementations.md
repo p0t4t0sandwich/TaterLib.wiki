@@ -45,7 +45,7 @@ Note: Features are backported, so it is safe to assume that all features missing
 
 - `EntityDeathEvent` needs `getDroppedExp`
 
-### Fabric 1.12
+### Fabric 1.12 and below
 
 - `FabricPlayerAdvancementProgressMixin` and `FabricPlayerAdvancementFinishedMixin` need to be implemented
 
