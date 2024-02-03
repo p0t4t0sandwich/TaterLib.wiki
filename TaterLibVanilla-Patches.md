@@ -1,17 +1,27 @@
 Effectively "patches", minor changes to the common vanilla implementation are implemented as mixins.
 
+## 1.19.4 -> 1.20
+
+### TaterLib Classes
+
+Entity#getLevel() -> Entity#level()
+- VanillaEntity.getDimension
+- VanillaEntity.getBiome
+
+### Mixins
+
+- EntityDamageMixin
+
 ## 1.20 -> 1.20.2
+
+### TaterLib Classes
 
 - VanillaPlayer.getPing
 - VanillaPlayer.sendPluginMessage
 
-
-# Other Differences
-
-## 1.20 -> 1.20.2
-
 ### Events
 
+Notable change: Advancement ->  AdvancementHolder
 - VanillaPlayerAdvancementEvent
 - VanillaPluginMessageEvent
 
@@ -20,5 +30,4 @@ Effectively "patches", minor changes to the common vanilla implementation are im
 - PlayerAdvancementFinishedMixin
 - PlayerAdvancementProgressMixin
 - PlayerLoginMixin
-- PlayerLogoutMixin
 - PluginMessagesMixin
