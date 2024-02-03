@@ -2,6 +2,10 @@ Effectively "patches", minor changes to the common vanilla implementation are im
 
 ## 1.19.2 -> 1.19.3
 
+### TaterLib Classes
+
+- VanillaEntity.teleport
+
 ## 1.19.3 -> 1.19.4
 
 ### Events
