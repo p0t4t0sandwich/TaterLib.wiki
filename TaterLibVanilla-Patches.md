@@ -5,6 +5,7 @@ Effectively "patches", minor changes to the common vanilla implementation are im
 ### TaterLib Classes
 
 - VanillaEntity.teleport
+- VanillaLocation.<init>(BlockPos blockPos, Level level)
 - VanillaPlayer.setSpawn
 
 ## 1.19.3 -> 1.19.4
