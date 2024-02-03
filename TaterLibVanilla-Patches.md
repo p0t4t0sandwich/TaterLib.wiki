@@ -1,6 +1,6 @@
 Effectively "patches", minor changes to the common vanilla implementation are implemented as mixins.
 
-## 1.19.2 -> 1.19.3
+## 1.19.1 -> 1.19.3
 
 ### TaterLib Classes
 
