@@ -1,5 +1,11 @@
 Effectively "patches", minor changes to the common vanilla implementation are implemented as mixins.
 
+## 1.19.3 -> 1.19.4
+
+### Events
+
+- VanillaEntityDamageEvent.getCause
+
 ## 1.19.4 -> 1.20
 
 ### TaterLib Classes
