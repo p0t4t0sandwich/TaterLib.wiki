@@ -2,6 +2,10 @@ Effectively "patches", minor changes to the common vanilla implementation are im
 
 ## 1.19 -> 1.19.1
 
+### TaterLib Classes
+
+- VanillaCommandSender.sendMessage
+
 ### Mixins
 
 - PlayerMessageMixin
