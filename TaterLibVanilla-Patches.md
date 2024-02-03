@@ -2,15 +2,15 @@ Effectively "patches", minor changes to the common vanilla implementation are im
 
 ## 1.19.2 -> 1.19.3
 
-### Mixins
-
-ServerStartedMixin
-
 ## 1.19.3 -> 1.19.4
 
 ### Events
 
 - VanillaEntityDamageEvent.getCause
+
+### Mixins
+
+- ServerStartedMixin
 
 ## 1.19.4 -> 1.20
 
