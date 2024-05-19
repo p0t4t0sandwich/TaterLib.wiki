@@ -57,4 +57,15 @@ Notable change: Advancement ->  AdvancementHolder
 - PlayerAdvancementFinishedMixin
 - PlayerAdvancementProgressMixin
 - PlayerLoginMixin
-- PluginMessagesMixin
+- CustomPayloadMixin
+
+## 1.20.4 -> 1.20.6
+
+### TaterLib Classes
+
+- VanillaItemStack.hasDisplayName
+- VanillaItemStack.setDisplayName
+
+### Mixins
+
+- CustomPayloadMixin
