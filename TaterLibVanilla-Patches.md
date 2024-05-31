@@ -1,5 +1,18 @@
 Effectively "patches", minor changes to the common vanilla implementation are implemented as mixins.
 
+## 1.18 -> 1.19 changes:
+
+- `ServerStartingMixin_1_18`
+  - specifically the AW entry for `MinecraftServer.resources`
+- `VanillaEntity#biome()`
+- `VanillaEntityDeathEvent#droppedExp()`
+  - added AW for protected `LivingEntity#getExperienceReward(Player)`)
+- `VanillaBrigadierCommandRegisterEvent#getPlayer(CommandSourceStack)`
+
+## 1.18 -> 1.18.2
+
+Changes to command registration
+
 ## 1.19 -> 1.19.1
 
 ### TaterLib Classes
