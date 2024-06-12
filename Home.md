@@ -21,6 +21,11 @@ dependencies {
 }
 ```
 
+## FAQ
+
+Q: "So wait, I can't instantiate any new objects?"
+A: "Not at the moment, no. Though in the future I'll be planning on going with builder patterns that'll hopefully be able to fill the gap. (`ItemStack#clone()` is a nasty workaround that I've been able to use to create "new" `ItemStack`s of different size, but not of a different type)"
+
 ## Getting Started
 
 Follow this [guide](https://github.com/p0t4t0sandwich/TaterLib/wiki/Getting-Started) to get started working with cross-API and cross-version plugin/mods!
