@@ -24,6 +24,7 @@ dependencies {
 ## FAQ
 
 Q: "So wait, I can't instantiate any new objects?"
+
 A: "Not at the moment, no. Though in the future I'll be planning on going with builder patterns that'll hopefully be able to fill the gap. (`ItemStack#clone()` is a nasty workaround that I've been able to use to create "new" `ItemStack`s of different size, but not of a different type)"
 
 ## Getting Started
