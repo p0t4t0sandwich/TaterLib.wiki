@@ -82,3 +82,11 @@ Notable change: Advancement ->  AdvancementHolder
 ### Mixins
 
 - CustomPayloadMixin
+
+## 1.20.6 - 1.21
+
+- `ResourceLocation.of` -> `ResourceLocation.bySeparator`
+- `Entity#teleport`: `serverLevel.get()` -> `DimensionTransition`
+- `PlayerLogoutMixin` `onLogout(Component reason` -> `onLogout(DisconnectionDetails details)`
+- `VanillaEntityDeathEvent` `getExperienceReward` -> `getExperienceReward((ServerLevel) entity.level(), entity)`
+- `PlayerRespawnMixin` `onPlayerRespawn(ServerPlayer player, boolean alive)` -> ``onPlayerRespawn(ServerPlayer player, boolean alive, Entity.RemovalReason removalReason)`
