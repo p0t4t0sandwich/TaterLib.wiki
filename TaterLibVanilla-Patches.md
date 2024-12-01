@@ -1,4 +1,38 @@
 Effectively "patches", minor changes to the common vanilla implementation are implemented as mixins.
+(This list has gone by the wayside and needs updating, more serves as a fun notes section)
+
+## 1.14.4 -> 1.15
+- `VanillaPlayer.setSpawn` -- now uses `BlockPos,boolean,boolean` instead of `BlockPos,boolean`
+
+## 1.15 -> 1.16
+- `VanillaLivingEntity.setMaxHealth` -- `SharedMonsterAttributes` changed to `Attributes`
+- `VanillaCommandRegisterEvent,VanillaBrigadierCommandRegisterEvent` -- `Commands.CommandSelection` enum added in 1.16
+- `VanillaWorld.dimension` -- Transition from using the registry to getting the `ResourceLocation` from the level directly via `level.location()`
+- `VanillaItemStack.setDisplayName` -- changed from `TextComponent::new` to `Component::nullToEmpty` 
+- `VanillaEntity.setCustomName` -- changed from `TextComponent::new` to `Component::nullToEmpty` 
+- `VanillaEntity.biome` -- chaned from `entity.getCommandSenderBlockPosition()` to `entity.blockPosition()`
+- `VanillaEntity.teleport` -- `entity.changeDimension` now takes a server level rather than a dimentiontype
+- `VanillaPlayer.sendMessage,kick` -- changed from `TextComponent::new` to `Component::nullToEmpty`
+- `VanillaPlayer.setSpawn` -- `setRespawnPosition` now takes an additional  `Dimension` argument
+- `VanillaCommandSender.sendMessage` -- changed from `TextComponent::new` to `Component::nullToEmpty`
+- `PlayerRespawnMixin` -- params changed from `player, dimensionType, alive` to `player, alive`
+- `ServerStartingMixin,ServerStartedMixin` -- target `MinecraftServer.run` renamed to `MinecraftServer.runServer`
+
+## 1.16.1 -> 1.16.5
+- `VanillaEntity.biome` -- `Registry` replaced by `BuiltinRegistries`
+- `VanillaPlayer.setSpawn` -- `setRespawnPosition` uses an added float parameter
+
+## 1.16.5 -> 1.17
+- `VanillaEntity.teleport` -- Java version changes, and now uses `entity.getRotationVector()`
+- `VanillaEntity.removed` -- Now uses 
+- `VanillaEntityDeathEvent.droppedExp` -- Java version changes
+- `VanillaLocation#new(Entity)` -- `entity.remove()` is parameterless
+- `VanillaPlayer.inventory` -- Uses `player.inventory` property
+- `VanillaPlayer`
+  - `allowFlight,canFly,isFlying,setFlying` -- uses `player.abilities` property
+- `PlayerMessageMixin,PlayerLogoutMixin` -- uses `ServerboundChatPacket.player` instead of `ServerboundChatPacket.getPlayer`
+- `CustomPayloadPacket` -- no longer requires an accessor for `identifier`
+- `CustomPayloadMixin` -- uses `player` instead of `getPlayer`
 
 ## 1.18 -> 1.19 changes:
 
