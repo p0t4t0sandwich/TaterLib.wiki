@@ -124,3 +124,20 @@ Notable change: Advancement ->  AdvancementHolder
 - `PlayerLogoutMixin` `onLogout(Component reason` -> `onLogout(DisconnectionDetails details)`
 - `VanillaEntityDeathEvent` `getExperienceReward` -> `getExperienceReward((ServerLevel) entity.level(), entity)`
 - `PlayerRespawnMixin` `onPlayerRespawn(ServerPlayer player, boolean alive)` -> `onPlayerRespawn(ServerPlayer player, boolean alive, Entity.RemovalReason removalReason)`
+
+## 1.21 -> 1.21.2
+### `Entity_API` Mixin
+- `Entity#changeDimension(DimensionTransition)` -> `Entity#teleport(TeleportTransition)`
+- changed `entity1 -> {}` to `TeleportTransition.DO_NOTHING`
+- `Entity#hasPermissions(int)` no longer exisits, moved API impl to `Player_API`
+- `Entity#sendSystemMessage(Component)` no longer exisits, moved API impl to `Player_API`
+
+### `LivingEntity_API` Mixin
+- `LivingEntity#hurt` -> `LivingEntity#hurtServer`
+
+### `Player_API` Mixin
+- Now implements `permissible$hasPermission` instead of `Entity_API`
+- Now implements `cmdSender$sendMessage` instead of `Entity_API`
+
+### Scheduler
+- `net.minecraft.Util#backgroundExecutor` returning `ExecutorService` -> `TracingExecutor`
